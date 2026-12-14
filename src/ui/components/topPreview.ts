@@ -65,6 +65,7 @@ export function createTopPreview(
       ctx.save();
       ctx.translate(cx, cy);
       ctx.rotate(angle + offsetRad);
+      ctx.fillStyle = '#ffffff';
       ctx.font = `${Math.round(r * 0.56)}px ${EMOJI_FONT}`;
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
@@ -89,6 +90,7 @@ export function createTopPreview(
     }
     drawRing(0);
 
+    ctx.fillStyle = '#ffffff';
     ctx.font = `${Math.round(r * 0.66)}px ${EMOJI_FONT}`;
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';

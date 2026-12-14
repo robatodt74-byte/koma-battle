@@ -160,6 +160,17 @@ export class AppStore {
     this.persistAndNotify();
   }
 
+  applyShareHash(hash: string): boolean {
+    const shared = decodeShareHash(hash);
+    if (!shared) return false;
+    this.state = {
+      ...this.state,
+      specs: [cloneSpec(shared[0]), cloneSpec(shared[1])],
+    };
+    this.persistAndNotify();
+    return true;
+  }
+
   setMode(mode: Mode): void {
     this.state = { ...this.state, mode };
     this.persistAndNotify();

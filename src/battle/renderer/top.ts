@@ -21,6 +21,7 @@ function drawRingEmojis(
 ): void {
   ctx.save();
   ctx.rotate(top.angle + angleOffset);
+  ctx.fillStyle = '#ffffff';
   const fontSize = Math.max(10, rPx * 0.58);
   ctx.font = `${fontSize}px ${EMOJI_FONT_FAMILY}`;
   ctx.textAlign = 'center';
@@ -168,6 +169,7 @@ export function drawTop(
 
   // Center core emoji
   const coreFont = Math.max(12, rPx * 0.72);
+  ctx.fillStyle = '#ffffff';
   ctx.font = `${coreFont}px ${EMOJI_FONT_FAMILY}`;
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';

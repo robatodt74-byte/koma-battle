@@ -175,9 +175,20 @@ export function mountApp(root: HTMLElement): () => void {
     renderScreen(nextScreen);
   });
 
+  const onHashChange = (): void => {
+    if (store.applyShareHash(window.location.hash)) {
+      if (router.screen !== 'setup') {
+        router.navigate('setup', { replace: true });
+      }
+      showToast('共有コマを読み込みました');
+    }
+  };
+  window.addEventListener('hashchange', onHashChange);
+
   renderScreen(router.screen);
 
   return () => {
+    window.removeEventListener('hashchange', onHashChange);
     unsubStore();
     unsubRouter();
     settingsDialog?.close();

@@ -1,7 +1,7 @@
 import type { Vec } from '../../contracts';
 
-export const HUD_TOP_MARGIN = 68;
-export const HINT_BOTTOM_MARGIN = 32;
+export const HUD_TOP_MARGIN = 16;
+export const HINT_BOTTOM_MARGIN = 16;
 export const MAX_DPR = 2;
 
 export interface ViewportMetrics {
