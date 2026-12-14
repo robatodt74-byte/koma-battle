@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.worktrees/
+playwright-report/
+test-results/
+.wrangler/
+.DS_Store
+*.tsbuildinfo
