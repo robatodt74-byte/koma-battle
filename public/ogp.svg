@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <title>風車ベーゴマバトル OGP</title>
+  <defs>
+    <radialGradient id="floor" cx="50%" cy="52%" r="55%">
+      <stop offset="0%" stop-color="#1f273d" />
+      <stop offset="100%" stop-color="#0e1118" />
+    </radialGradient>
+    <radialGradient id="bowl" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#252e47" />
+      <stop offset="100%" stop-color="#131826" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#floor)" />
+  <circle cx="600" cy="335" r="245" fill="url(#bowl)" stroke="#2b344d" stroke-width="10" />
+  <circle cx="600" cy="335" r="185" fill="none" stroke="#2b344d" stroke-width="2" stroke-dasharray="10 10" />
+  <circle cx="600" cy="335" r="115" fill="none" stroke="#2b344d" stroke-width="2" />
+
+  <!-- P1 Top -->
+  <g transform="translate(455 345)">
+    <circle r="66" fill="#181d2a" stroke="#ff565c" stroke-width="6" />
+    <path d="M0 -50 L11 -16 L0 0 L-11 -16 Z" fill="#ff565c" />
+    <path d="M50 0 L16 11 L0 0 L16 -11 Z" fill="#ff565c" />
+    <path d="M0 50 L-11 16 L0 0 L11 16 Z" fill="#ff565c" />
+    <path d="M-50 0 L-16 -11 L0 0 L-16 11 Z" fill="#ff565c" />
+    <circle r="18" fill="#f7c948" />
+  </g>
+
+  <!-- Impact spark -->
+  <g transform="translate(600 335)">
+    <polygon points="0,-42 10,-10 42,0 10,10 0,42 -10,10 -42,0 -10,-10" fill="#f7c948" />
+  </g>
+
+  <!-- P2 Top -->
+  <g transform="translate(745 325)">
+    <circle r="66" fill="#181d2a" stroke="#38a3ff" stroke-width="6" />
+    <path d="M0 -50 L11 -16 L0 0 L-11 -16 Z" fill="#38a3ff" />
+    <path d="M50 0 L16 11 L0 0 L16 -11 Z" fill="#38a3ff" />
+    <path d="M0 50 L-11 16 L0 0 L11 16 Z" fill="#38a3ff" />
+    <path d="M-50 0 L-16 -11 L0 0 L-16 11 Z" fill="#38a3ff" />
+    <circle r="18" fill="#f4f5f9" />
+  </g>
+
+  <text x="600" y="95" text-anchor="middle" fill="#f4f5f9" font-size="60" font-weight="900" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+    風車<tspan fill="#f7c948">ベーゴマ</tspan>バトル
+  </text>
+  <text x="600" y="592" text-anchor="middle" fill="#98a3be" font-size="26" font-weight="700" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+    絵文字5つで最強のコマを組め — MODERN ARCADE BEIGOMA ARENA
+  </text>
+</svg>
