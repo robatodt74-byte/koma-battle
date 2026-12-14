@@ -1,0 +1,43 @@
+:root {
+  --bg-floor: #0e1118;
+  --bg-console: #181d2a;
+  --bg-console-elevated: #1e2536;
+  --bg-socket: #10141f;
+  --border-crisp: #2b344d;
+  --border-subtle: #20283c;
+
+  --text-primary: #f4f5f9;
+  --text-muted: #98a3be;
+
+  --p1: #ff565c;
+  --p1-soft: rgba(255, 86, 92, 0.16);
+  --p1-glow: rgba(255, 86, 92, 0.35);
+
+  --p2: #38a3ff;
+  --p2-soft: rgba(56, 163, 255, 0.16);
+  --p2-glow: rgba(56, 163, 255, 0.35);
+
+  --gold: #f7c948;
+  --gold-soft: rgba(247, 201, 72, 0.16);
+  --gold-shadow: #9b7714;
+
+  --danger: #ff6b6b;
+  --success: #3dd68c;
+
+  --font-sans:
+    "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP",
+    "Yu Gothic UI", system-ui, -apple-system, sans-serif;
+  --font-emoji:
+    "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", "Hiragino Sans",
+    sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  --shadow-console: 0 8px 24px rgba(0, 0, 0, 0.38);
+  --shadow-inset: inset 0 2px 6px rgba(0, 0, 0, 0.55);
+
+  --transition-fast: 140ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
